@@ -112,9 +112,6 @@ const TableOfContent = () => (
           <Link to="#LEVEL3">LEVEL3</Link>
         </li>
         <li>
-          <Link to="#NESTEGG">NESTEGG</Link>
-        </li>
-        <li>
           <Link to="#NTTCOM">NTTCOM</Link>
         </li>
         <li>

@@ -115,7 +115,6 @@
       "CANARIE",
       "JPIRR",
       "LACNIC",
-      "NESTEGG",
       "NTTCOM",
       "PANIX",
       "RADB",
@@ -132,16 +131,6 @@
       "noc.coreip@centurylink.com = AS3356/3549",
       "BBNMC@centurylink.com = AS209/22561/3561"
     ]
-  },
-  {
-    "name": "NESTEGG",
-    "dns_name": "whois.nestegg.net",
-    "import_source": ["ftp://ftp.nestegg.net/irr"],
-    "databases_mirrored": ["RADB"],
-    "mirror_port_and_info": "whois.nestegg.net, port 43",
-    "whois_location": "whois.nestegg.net",
-    "contact_info": "info@nestegg.com",
-    "noc_info": ["noc@nestegg.com"]
   },
   {
     "name": "NTTCOM",
@@ -197,7 +186,6 @@
       "NTTCOM",
       "ALTDB",
       "PANIX",
-      "NESTEGG",
       "LEVEL3",
       "REACH",
       "ARIN",
@@ -255,7 +243,6 @@
       "EPOCH",
       "JPIRR",
       "LEVEL3",
-      "NESTEGG",
       "NTTCOM",
       "PANIX",
       "PEGASUS",
