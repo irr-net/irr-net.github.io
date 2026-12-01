@@ -184,7 +184,7 @@
   {
     "name": "RADB",
     "dns_name": "whois.radb.net",
-    "import_source": ["ftp://ftp.radb.net/radb/dbase/radb.db.gz"],
+    "import_source": ["https://whois.radb.net/dbase/radb.db.gz"],
     "databases_mirrored": [
       "LACN",
       "IC",
