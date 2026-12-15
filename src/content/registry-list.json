@@ -156,6 +156,8 @@
       "REGISTROBR"
     ],
     "mirror_port_and_info": "rr.ntt.net, port 43",
+    "nrtm4_notification_file": "https://rr.ntt.net/nrtmv4/NTTCOM/update-notification-file.jose"
+    "nrtm4_public_key_file": "https://rr.ntt.net/nrtmv4/NTTCOM/nrtmv4_public_key.txt",
     "whois_location": "rr.ntt.net",
     "contact_info": "db-admin@rr.ntt.net",
     "noc_info": ["noc@ntt.net"]
